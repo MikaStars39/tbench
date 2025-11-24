@@ -1,0 +1,22 @@
+{
+  "Qwen3-VL-8B-Thinking": {
+    "output_file": "data/original/outputs_mathvista_qwen3vl_8b.json",
+    "model_path": "Qwen/Qwen3-VL-8B-Thinking"
+  },
+  "Qwen3-VL-30B-A3B-Thinking": {
+    "output_file": "data/original/outputs_mathvista_qwen3vl_30b_a3b_thinking.json",
+    "model_path": "Qwen/Qwen3-VL-30B-A3B-Thinking"
+  },
+  "ERNIE-4.5-VL-28B-A3B-Thinking": {
+    "output_file": "data/original/outputs_mathvista_ernie45vl_28b.json",
+    "model_path": "baidu/ERNIE-4.5-VL-28B-A3B-Thinking"
+  },
+  "GLM-4.1V-9B": {
+    "output_file": "data/original/outputs_mathvista_glm41v_9b.json",
+    "model_path": "THUDM/GLM-4.1V-9B"
+  },
+  "InternVL3-5-8B": {
+    "output_file": "data/original/outputs_mathvista_internvl3_5_8b.json",
+    "model_path": "OpenGVLab/InternVL3-5-8B"
+  }
+}

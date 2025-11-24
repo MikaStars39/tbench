@@ -1,0 +1,10 @@
+{
+  "avg_similarities": {
+    "ernie45vl_28b": 0.9491426612734795,
+    "glm41v_9b": 0.9231329719424248,
+    "internvl3_5_8b": 0.9200533264875412,
+    "qwen3vl_8b": 0.9531277418732643,
+    "qwen3vl_30b_a3b_thinking (基准)": 1.0
+  },
+  "num_questions": 500
+}

@@ -1,0 +1,1 @@
+python3 run.py --metadata outputs/20251124_110408/metadata.json

@@ -1,0 +1,10 @@
+{
+  "Qwen3-VL-8B-Thinking": {
+    "output_file": "Qwen3-VL-8B-Thinking_outputs.json",
+    "model_path": "Qwen/Qwen3-VL-8B-Thinking"
+  },
+  "ERNIE-4.5-VL-28B-A3B-Thinking": {
+    "output_file": "ERNIE-4.5-VL-28B-A3B-Thinking_outputs.json",
+    "model_path": "baidu/ERNIE-4.5-VL-28B-A3B-Thinking"
+  }
+}
